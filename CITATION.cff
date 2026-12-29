@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this workbench in your research, please cite it as below."
+title: "Rubin Workbench"
+type: software
+authors:
+  - family-names: Chin
+    given-names: "Mary P. W."
+    orcid: "https://orcid.org/0000-0001-5176-9723"
+    email: "me@marychin.org"
+repository-code: "https://github.com/marypwchin/rubin-workbench"
+license: Apache-2.0
+version: "0.1"
+keywords:
+  - Vera C. Rubin Observatory
+  - LSST
+  - Data Preview 1
+  - Data Preview 2

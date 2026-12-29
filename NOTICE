@@ -1,0 +1,10 @@
+Rubin Workbench
+Copyright 2026 Mary P. W. Chin
+
+Code: licensed under the Apache License, Version 2.0. See the LICENSE file for the full terms.
+Text and figures: licensed under the Creative Commons Attribution 4.0 International License
+(https://creativecommons.org/licenses/by/4.0/).
+
+Original contributions are attributed to Mary P. W. Chin unless otherwise indicated.
+This repository contains no Rubin Observatory data products; the notebooks query
+Data Previews 1 and 2 on the Rubin Science Platform, which requires Rubin data rights.

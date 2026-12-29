@@ -1,0 +1,12 @@
+# Rubin data that only data rights holders may access (Rubin data policy, DPOL-703)
+*.parquet
+case_files.csv
+private/
+
+# Local working files
+_snapshots/
+_previews/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+catboost_info/

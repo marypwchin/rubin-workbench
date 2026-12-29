@@ -1,0 +1,4 @@
+# scixplorer.org may answer automated requests with a human check.
+^https://scixplorer\.org/
+# theses.fr may leave automated requests without an answer.
+^https://theses\.fr/

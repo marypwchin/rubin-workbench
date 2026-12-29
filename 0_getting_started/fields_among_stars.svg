@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" font-family="DejaVu Sans, sans-serif">
+<defs><filter id="s" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#243746" flood-opacity=".12"/></filter></defs>
+<rect width="1200" height="900" fill="#fff"/>
+<text x="92.5" y="42.4" font-size="10.2" fill="#55687D" text-anchor="start" font-weight="bold" letter-spacing="1.06">RUBIN WORKBENCH / FIELDS</text>
+<text x="92.5" y="87.7" font-size="31.8" fill="#243746" text-anchor="start" font-weight="bold">Rubin’s DP1 and DP2 fields among familiar stars</text>
+<text x="92.5" y="116.5" font-size="18.2" fill="#56697D" text-anchor="start">The named fields of Data Previews 1 and 2 on a map of the whole sky, with east to the left</text>
+<rect x="82" y="150" width="1036" height="546" rx="19" fill="#F6FAFD" stroke="#BED0E2" stroke-width="1.6" filter="url(#s)"/>
+<ellipse cx="600" cy="420" rx="500" ry="250" fill="#fff" stroke="#87949E" stroke-width="1.6"/>
+<path d="M637.6 668.4 L677.8 663.1 L708.6 656.3 L735.0 648.6 L758.3 640.0 L779.2 630.8 L798.3 620.9 L815.7 610.6 L831.6 599.8 L846.2 588.5 L859.5 576.9 L871.5 565.0 L882.5 552.7 L892.3 540.2 L901.0 527.5 L908.6 514.5 L915.2 501.3 L920.8 488.0 L925.3 474.6 L928.8 461.0 L931.3 447.4 L932.8 433.7 L933.3 420.0 L932.8 406.3 L931.3 392.6 L928.8 379.0 L925.3 365.4 L920.8 352.0 L915.2 338.7 L908.6 325.5 L901.0 312.5 L892.3 299.8 L882.5 287.3 L871.5 275.0 L859.5 263.1 L846.2 251.5 L831.6 240.2 L815.7 229.4 L798.3 219.1 L779.2 209.2 L758.3 200.0 L735.0 191.4 L708.6 183.7 L677.8 176.9 L637.6 171.6" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<path d="M618.8 668.4 L638.9 663.1 L654.3 656.3 L667.5 648.6 L679.1 640.0 L689.6 630.8 L699.2 620.9 L707.9 610.6 L715.8 599.8 L723.1 588.5 L729.7 576.9 L735.8 565.0 L741.2 552.7 L746.1 540.2 L750.5 527.5 L754.3 514.5 L757.6 501.3 L760.4 488.0 L762.6 474.6 L764.4 461.0 L765.7 447.4 L766.4 433.7 L766.7 420.0 L766.4 406.3 L765.7 392.6 L764.4 379.0 L762.6 365.4 L760.4 352.0 L757.6 338.7 L754.3 325.5 L750.5 312.5 L746.1 299.8 L741.2 287.3 L735.8 275.0 L729.7 263.1 L723.1 251.5 L715.8 240.2 L707.9 229.4 L699.2 219.1 L689.6 209.2 L679.1 200.0 L667.5 191.4 L654.3 183.7 L638.9 176.9 L618.8 171.6" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<path d="M600.0 668.4 L600.0 663.1 L600.0 656.3 L600.0 648.6 L600.0 640.0 L600.0 630.8 L600.0 620.9 L600.0 610.6 L600.0 599.8 L600.0 588.5 L600.0 576.9 L600.0 565.0 L600.0 552.7 L600.0 540.2 L600.0 527.5 L600.0 514.5 L600.0 501.3 L600.0 488.0 L600.0 474.6 L600.0 461.0 L600.0 447.4 L600.0 433.7 L600.0 420.0 L600.0 406.3 L600.0 392.6 L600.0 379.0 L600.0 365.4 L600.0 352.0 L600.0 338.7 L600.0 325.5 L600.0 312.5 L600.0 299.8 L600.0 287.3 L600.0 275.0 L600.0 263.1 L600.0 251.5 L600.0 240.2 L600.0 229.4 L600.0 219.1 L600.0 209.2 L600.0 200.0 L600.0 191.4 L600.0 183.7 L600.0 176.9 L600.0 171.6" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<path d="M581.2 668.4 L561.1 663.1 L545.7 656.3 L532.5 648.6 L520.9 640.0 L510.4 630.8 L500.8 620.9 L492.1 610.6 L484.2 599.8 L476.9 588.5 L470.3 576.9 L464.2 565.0 L458.8 552.7 L453.9 540.2 L449.5 527.5 L445.7 514.5 L442.4 501.3 L439.6 488.0 L437.4 474.6 L435.6 461.0 L434.3 447.4 L433.6 433.7 L433.3 420.0 L433.6 406.3 L434.3 392.6 L435.6 379.0 L437.4 365.4 L439.6 352.0 L442.4 338.7 L445.7 325.5 L449.5 312.5 L453.9 299.8 L458.8 287.3 L464.2 275.0 L470.3 263.1 L476.9 251.5 L484.2 240.2 L492.1 229.4 L500.8 219.1 L510.4 209.2 L520.9 200.0 L532.5 191.4 L545.7 183.7 L561.1 176.9 L581.2 171.6" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<path d="M562.4 668.4 L522.2 663.1 L491.4 656.3 L465.0 648.6 L441.7 640.0 L420.8 630.8 L401.7 620.9 L384.3 610.6 L368.4 599.8 L353.8 588.5 L340.5 576.9 L328.5 565.0 L317.5 552.7 L307.7 540.2 L299.0 527.5 L291.4 514.5 L284.8 501.3 L279.2 488.0 L274.7 474.6 L271.2 461.0 L268.7 447.4 L267.2 433.7 L266.7 420.0 L267.2 406.3 L268.7 392.6 L271.2 379.0 L274.7 365.4 L279.2 352.0 L284.8 338.7 L291.4 325.5 L299.0 312.5 L307.7 299.8 L317.5 287.3 L328.5 275.0 L340.5 263.1 L353.8 251.5 L368.4 240.2 L384.3 229.4 L401.7 219.1 L420.8 209.2 L441.7 200.0 L465.0 191.4 L491.4 183.7 L522.2 176.9 L562.4 171.6" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<path d="M276.4 610.6 L923.6 610.6" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<text x="269.4" y="614.6" font-size="12.9" fill="#56697D" text-anchor="end">−60°</text>
+<path d="M142.6 521.0 L1057.4 521.0" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<text x="135.6" y="525.0" font-size="12.9" fill="#56697D" text-anchor="end">−30°</text>
+<path d="M100.0 420.0 L1100.0 420.0" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<path d="M142.6 319.0 L1057.4 319.0" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<text x="135.6" y="323.0" font-size="12.9" fill="#56697D" text-anchor="end">30°</text>
+<path d="M276.4 229.4 L923.6 229.4" fill="none" stroke="#DCE3E7" stroke-width="1.2"/>
+<text x="269.4" y="233.4" font-size="12.9" fill="#56697D" text-anchor="end">60°</text>
+<text x="270.7" y="415.0" font-size="12.9" fill="#87949E" text-anchor="start">120°</text>
+<text x="437.3" y="415.0" font-size="12.9" fill="#87949E" text-anchor="start">60°</text>
+<text x="604.0" y="415.0" font-size="12.9" fill="#87949E" text-anchor="start">0°</text>
+<text x="770.7" y="415.0" font-size="12.9" fill="#87949E" text-anchor="start">300°</text>
+<text x="937.3" y="415.0" font-size="12.9" fill="#87949E" text-anchor="start">240°</text>
+<path d="M354.6 394.6 L375.1 398.3 L369.4 421.0 L366.6 424.1 L363.4 426.6 L354.6 394.6" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M369.4 421.0 L383.0 448.1 L360.6 453.1 L363.4 426.6" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M342.3 481.2 L326.0 477.0 L322.1 509.2 L332.4 517.6" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M917.4 487.4 L917.0 496.7 L912.6 508.3" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M917.0 496.7 L892.3 509.3 L865.2 534.8 L856.3 546.7 L818.8 562.0 L833.2 543.7" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M710.8 271.1 L727.8 286.5 L773.2 325.7" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M719.8 306.2 L727.8 286.5 L742.5 271.6" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<path d="M594.6 322.0 L636.1 325.3 L637.5 368.1 L591.0 368.2 L594.6 322.0" fill="none" stroke="#228833" stroke-width="1.6" stroke-opacity=".5"/>
+<polygon points="354.6,388.1 356.2,392.4 360.8,392.6 357.2,395.5 358.5,399.9 354.6,397.4 350.8,399.9 352.0,395.5 348.5,392.6 353.0,392.4" fill="#228833"/>
+<polygon points="375.1,391.8 376.7,396.0 381.3,396.2 377.7,399.1 378.9,403.5 375.1,401.0 371.3,403.5 372.5,399.1 368.9,396.2 373.5,396.0" fill="#228833"/>
+<polygon points="369.4,414.5 371.1,418.8 375.6,419.0 372.0,421.9 373.3,426.3 369.4,423.8 365.6,426.3 366.9,421.9 363.3,419.0 367.8,418.8" fill="#228833"/>
+<polygon points="366.6,417.6 368.2,421.9 372.7,422.1 369.2,425.0 370.4,429.4 366.6,426.8 362.7,429.4 364.0,425.0 360.4,422.1 365.0,421.9" fill="#228833"/>
+<polygon points="363.4,420.1 365.0,424.4 369.6,424.6 366.0,427.5 367.3,431.9 363.4,429.4 359.6,431.9 360.8,427.5 357.3,424.6 361.8,424.4" fill="#228833"/>
+<polygon points="360.6,446.6 362.2,450.9 366.8,451.1 363.2,453.9 364.4,458.3 360.6,455.8 356.8,458.3 358.0,453.9 354.4,451.1 359.0,450.9" fill="#228833"/>
+<polygon points="383.0,441.6 384.6,445.9 389.1,446.1 385.6,448.9 386.8,453.3 383.0,450.8 379.1,453.3 380.4,448.9 376.8,446.1 381.4,445.9" fill="#228833"/>
+<polygon points="342.3,474.7 343.9,479.0 348.5,479.2 344.9,482.0 346.1,486.4 342.3,483.9 338.5,486.4 339.7,482.0 336.1,479.2 340.7,479.0" fill="#228833"/>
+<polygon points="326.0,470.5 327.7,474.8 332.2,475.0 328.6,477.8 329.9,482.2 326.0,479.7 322.2,482.2 323.4,477.8 319.9,475.0 324.4,474.8" fill="#228833"/>
+<polygon points="322.1,502.7 323.7,507.0 328.3,507.2 324.7,510.0 325.9,514.5 322.1,511.9 318.3,514.5 319.5,510.0 315.9,507.2 320.5,507.0" fill="#228833"/>
+<polygon points="332.4,511.1 334.0,515.4 338.6,515.6 335.0,518.5 336.2,522.9 332.4,520.4 328.5,522.9 329.8,518.5 326.2,515.6 330.8,515.4" fill="#228833"/>
+<polygon points="917.4,480.9 919.0,485.2 923.5,485.4 920.0,488.2 921.2,492.6 917.4,490.1 913.5,492.6 914.8,488.2 911.2,485.4 915.8,485.2" fill="#228833"/>
+<polygon points="917.0,490.2 918.6,494.5 923.2,494.7 919.6,497.6 920.8,502.0 917.0,499.5 913.2,502.0 914.4,497.6 910.8,494.7 915.4,494.5" fill="#228833"/>
+<polygon points="912.6,501.8 914.2,506.1 918.8,506.3 915.2,509.1 916.4,513.5 912.6,511.0 908.8,513.5 910.0,509.1 906.4,506.3 911.0,506.1" fill="#228833"/>
+<polygon points="892.3,502.8 893.9,507.1 898.4,507.3 894.9,510.2 896.1,514.6 892.3,512.1 888.4,514.6 889.7,510.2 886.1,507.3 890.7,507.1" fill="#228833"/>
+<polygon points="865.2,528.3 866.8,532.6 871.4,532.8 867.8,535.6 869.0,540.1 865.2,537.5 861.4,540.1 862.6,535.6 859.0,532.8 863.6,532.6" fill="#228833"/>
+<polygon points="856.3,540.2 857.9,544.5 862.5,544.7 858.9,547.5 860.1,551.9 856.3,549.4 852.5,551.9 853.7,547.5 850.1,544.7 854.7,544.5" fill="#228833"/>
+<polygon points="818.8,555.5 820.4,559.7 824.9,559.9 821.3,562.8 822.6,567.2 818.8,564.7 814.9,567.2 816.2,562.8 812.6,559.9 817.1,559.7" fill="#228833"/>
+<polygon points="833.2,537.2 834.8,541.5 839.4,541.7 835.8,544.5 837.0,548.9 833.2,546.4 829.4,548.9 830.6,544.5 827.0,541.7 831.6,541.5" fill="#228833"/>
+<polygon points="710.8,264.6 712.4,268.9 717.0,269.1 713.4,272.0 714.6,276.4 710.8,273.9 707.0,276.4 708.2,272.0 704.6,269.1 709.2,268.9" fill="#228833"/>
+<polygon points="727.8,280.0 729.4,284.2 734.0,284.4 730.4,287.3 731.7,291.7 727.8,289.2 724.0,291.7 725.2,287.3 721.7,284.4 726.2,284.2" fill="#228833"/>
+<polygon points="773.2,319.2 774.8,323.4 779.4,323.6 775.8,326.5 777.0,330.9 773.2,328.4 769.4,330.9 770.6,326.5 767.0,323.6 771.6,323.4" fill="#228833"/>
+<polygon points="719.8,299.7 721.4,304.0 726.0,304.2 722.4,307.1 723.7,311.5 719.8,309.0 716.0,311.5 717.2,307.1 713.7,304.2 718.2,304.0" fill="#228833"/>
+<polygon points="742.5,265.1 744.1,269.4 748.7,269.6 745.1,272.4 746.4,276.9 742.5,274.3 738.7,276.9 739.9,272.4 736.3,269.6 740.9,269.4" fill="#228833"/>
+<polygon points="594.6,315.5 596.2,319.8 600.8,320.0 597.2,322.8 598.5,327.2 594.6,324.7 590.8,327.2 592.0,322.8 588.5,320.0 593.0,319.8" fill="#228833"/>
+<polygon points="636.1,318.8 637.7,323.0 642.3,323.2 638.7,326.1 640.0,330.5 636.1,328.0 632.3,330.5 633.5,326.1 630.0,323.2 634.5,323.0" fill="#228833"/>
+<polygon points="637.5,361.6 639.1,365.9 643.7,366.1 640.1,369.0 641.3,373.4 637.5,370.8 633.7,373.4 634.9,369.0 631.3,366.1 635.9,365.9" fill="#228833"/>
+<polygon points="591.0,361.7 592.6,366.0 597.2,366.2 593.6,369.1 594.8,373.5 591.0,370.9 587.2,373.5 588.4,369.1 584.8,366.2 589.4,366.0" fill="#228833"/>
+<polygon points="413.3,357.2 414.9,361.5 419.5,361.7 415.9,364.6 417.1,369.0 413.3,366.5 409.5,369.0 410.7,364.6 407.1,361.7 411.7,361.5" fill="#228833"/>
+<polygon points="405.0,584.0 406.6,588.3 411.2,588.5 407.6,591.4 408.9,595.8 405.0,593.3 401.2,595.8 402.4,591.4 398.9,588.5 403.4,588.3" fill="#228833"/>
+<polygon points="553.8,596.7 555.4,601.0 560.0,601.2 556.4,604.0 557.6,608.4 553.8,605.9 550.0,608.4 551.2,604.0 547.6,601.2 552.2,601.0" fill="#228833"/>
+<polygon points="424.7,262.5 426.3,266.8 430.9,267.0 427.3,269.8 428.6,274.3 424.7,271.7 420.9,274.3 422.1,269.8 418.6,267.0 423.1,266.8" fill="#228833"/>
+<polygon points="183.2,372.6 184.8,376.9 189.4,377.1 185.8,379.9 187.0,384.4 183.2,381.8 179.4,384.4 180.6,379.9 177.0,377.1 181.6,376.9" fill="#228833"/>
+<polygon points="1035.7,451.7 1037.3,455.9 1041.9,456.1 1038.3,459.0 1039.5,463.4 1035.7,460.9 1031.8,463.4 1033.1,459.0 1029.5,456.1 1034.1,455.9" fill="#228833"/>
+<polygon points="991.7,348.2 993.3,352.5 997.9,352.7 994.3,355.6 995.5,360.0 991.7,357.5 987.9,360.0 989.1,355.6 985.5,352.7 990.1,352.5" fill="#228833"/>
+<polygon points="792.2,284.5 793.8,288.8 798.4,289.0 794.8,291.9 796.0,296.3 792.2,293.8 788.4,296.3 789.6,291.9 786.0,289.0 790.6,288.8" fill="#228833"/>
+<polygon points="771.8,383.1 773.4,387.4 778.0,387.6 774.4,390.5 775.6,394.9 771.8,392.4 768.0,394.9 769.2,390.5 765.6,387.6 770.2,387.4" fill="#228833"/>
+<polygon points="639.7,513.3 641.3,517.6 645.9,517.8 642.3,520.6 643.5,525.0 639.7,522.5 635.9,525.0 637.1,520.6 633.5,517.8 638.1,517.6" fill="#228833"/>
+<polygon points="847.8,606.3 849.4,610.6 854.0,610.8 850.4,613.6 851.6,618.0 847.8,615.5 844.0,618.0 845.2,613.6 841.6,610.8 846.2,610.6" fill="#228833"/>
+<text x="362.6" y="381.6" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Orion</text>
+<text x="308.1" y="515.2" font-size="16" fill="#228833" text-anchor="end" font-style="italic">Canis Major</text>
+<text x="312.0" y="483.0" font-size="16" fill="#228833" text-anchor="end" font-style="italic">Sirius</text>
+<text x="917.4" y="474.4" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Scorpius</text>
+<text x="724.8" y="258.1" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Cygnus</text>
+<text x="616.1" y="312.3" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Square of Pegasus</text>
+<text x="413.3" y="350.7" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Aldebaran</text>
+<text x="391.0" y="596.5" font-size="16" fill="#228833" text-anchor="end" font-style="italic">Canopus</text>
+<text x="539.8" y="609.2" font-size="16" fill="#228833" text-anchor="end" font-style="italic">Achernar</text>
+<text x="424.7" y="256.0" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Capella</text>
+<text x="183.2" y="366.1" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Regulus</text>
+<text x="1035.7" y="483.2" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Spica</text>
+<text x="991.7" y="341.7" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Arcturus</text>
+<text x="806.2" y="297.0" font-size="16" fill="#228833" text-anchor="start" font-style="italic">Vega</text>
+<text x="771.8" y="376.6" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Altair</text>
+<text x="639.7" y="506.8" font-size="16" fill="#228833" text-anchor="middle" font-style="italic">Fomalhaut</text>
+<text x="833.8" y="618.8" font-size="16" fill="#228833" text-anchor="end" font-style="italic">Alpha Centauri</text>
+<circle cx="578.5" cy="565.0" r="6.5" fill="#4477AA"/>
+<circle cx="501.3" cy="436.4" r="6.5" fill="#4477AA"/>
+<circle cx="463.8" cy="514.8" r="6.5" fill="#4477AA"/>
+<circle cx="473.9" cy="580.5" r="6.5" fill="#4477AA"/>
+<circle cx="463.0" cy="576.4" r="6.5" fill="#4477AA"/>
+<circle cx="183.2" cy="412.8" r="6.5" fill="#4477AA"/>
+<circle cx="588.3" cy="579.9" r="6.5" fill="#EE6677"/>
+<circle cx="1098.6" cy="421.0" r="6.5" fill="#EE6677"/>
+<circle cx="1080.3" cy="396.4" r="6.5" fill="#EE6677"/>
+<circle cx="1010.0" cy="444.0" r="6.5" fill="#EE6677"/>
+<circle cx="989.2" cy="476.9" r="6.5" fill="#EE6677"/>
+<circle cx="919.2" cy="551.2" r="6.5" fill="#EE6677"/>
+<circle cx="848.4" cy="555.8" r="6.5" fill="#EE6677"/>
+<circle cx="832.1" cy="501.0" r="6.5" fill="#EE6677"/>
+<circle cx="772.8" cy="576.9" r="6.5" fill="#EE6677"/>
+<circle cx="788.6" cy="488.7" r="6.5" fill="#EE6677"/>
+<circle cx="739.2" cy="555.8" r="6.5" fill="#EE6677"/>
+<circle cx="708.2" cy="471.5" r="6.5" fill="#EE6677"/>
+<circle cx="592.1" cy="640.2" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<circle cx="495.3" cy="396.1" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<circle cx="501.4" cy="535.3" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<circle cx="463.4" cy="514.8" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<circle cx="473.4" cy="579.1" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<circle cx="351.7" cy="504.6" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<circle cx="308.0" cy="455.9" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<text x="609.1" y="646.2" font-size="16" fill="#243746" text-anchor="start">47 Tuc</text>
+<text x="512.3" y="396.1" font-size="16" fill="#243746" text-anchor="start">Low Ecliptic Latitude</text>
+<text x="518.4" y="541.3" font-size="16" fill="#243746" text-anchor="start">Fornax</text>
+<text x="480.4" y="520.8" font-size="16" fill="#243746" text-anchor="start">ECDFS</text>
+<text x="490.4" y="585.1" font-size="16" fill="#243746" text-anchor="start">EDFS</text>
+<text x="351.7" y="540.6" font-size="16" fill="#243746" text-anchor="middle">Low Galactic Latitude</text>
+<text x="291.0" y="461.9" font-size="16" fill="#243746" text-anchor="end">Seagull Nebula</text>
+<text x="590.5" y="567.0" font-size="16" fill="#4477AA" text-anchor="start">ELAIS S1</text>
+<text x="501.3" y="461.4" font-size="16" fill="#4477AA" text-anchor="middle">XMM LSS</text>
+<text x="183.2" y="437.8" font-size="16" fill="#4477AA" text-anchor="middle">COSMOS</text>
+<text x="600.3" y="587.9" font-size="16" fill="#EE6677" text-anchor="start">Abell 2764</text>
+<text x="1085.6" y="429.0" font-size="16" fill="#EE6677" text-anchor="end">DESI SV3 R1</text>
+<text x="1067.3" y="396.4" font-size="16" fill="#EE6677" text-anchor="end">M49</text>
+<text x="848.4" y="580.8" font-size="16" fill="#EE6677" text-anchor="middle">Prawn</text>
+<text x="832.1" y="526.0" font-size="16" fill="#EE6677" text-anchor="middle">Trifid-Lagoon</text>
+<text x="788.6" y="475.7" font-size="16" fill="#EE6677" text-anchor="middle">New Horizons</text>
+<polygon points="112.0,643.5 113.6,647.8 118.2,648.0 114.6,650.8 115.8,655.3 112.0,652.7 108.2,655.3 109.4,650.8 105.8,648.0 110.4,647.8" fill="#228833"/>
+<text x="130.0" y="655.0" font-size="14" fill="#228833" text-anchor="start" font-style="italic">Landmark star</text>
+<circle cx="112.0" cy="676.0" r="11" fill="none" stroke="#243746" stroke-width="2"/>
+<text x="130.0" y="681.0" font-size="14" fill="#243746" text-anchor="start">DP1 field</text>
+<circle cx="900.0" cy="650.0" r="6.5" fill="#4477AA"/>
+<text x="916.0" y="655.0" font-size="14" fill="#4477AA" text-anchor="start">DP2 deep drilling field</text>
+<circle cx="900.0" cy="676.0" r="6.5" fill="#EE6677"/>
+<text x="916.0" y="681.0" font-size="14" fill="#EE6677" text-anchor="start">DP2 small field</text>
+<rect x="82" y="716" width="334" height="138" rx="19" fill="#F6FAFD" stroke="#BED0E2" stroke-width="1.6"/>
+<text x="104.0" y="757.0" font-size="27" fill="#243746" text-anchor="start" font-weight="bold">8° from Sirius</text>
+<text x="104.0" y="784.0" font-size="14" fill="#243746" text-anchor="start" font-weight="bold">Seagull Nebula, DP1</text>
+<text x="104.0" y="809.0" font-size="14" fill="#344C61" text-anchor="start">The brightest star in the night sky</text>
+<text x="104.0" y="829.0" font-size="14" fill="#344C61" text-anchor="start">lies south of this field.</text>
+<rect x="433" y="716" width="334" height="138" rx="19" fill="#F5F9FD" stroke="#B3C9E0" stroke-width="1.6"/>
+<text x="455.0" y="757.0" font-size="27" fill="#243746" text-anchor="start" font-weight="bold">10° from Regulus</text>
+<text x="455.0" y="784.0" font-size="14" fill="#243746" text-anchor="start" font-weight="bold">COSMOS, DP2</text>
+<text x="455.0" y="809.0" font-size="14" fill="#344C61" text-anchor="start">The brightest star in Leo lies north</text>
+<text x="455.0" y="829.0" font-size="14" fill="#344C61" text-anchor="start">of this field.</text>
+<rect x="784" y="716" width="334" height="138" rx="19" fill="#FFF8F9" stroke="#E9B7BF" stroke-width="1.6"/>
+<text x="806.0" y="757.0" font-size="27" fill="#243746" text-anchor="start" font-weight="bold">In Scorpius</text>
+<text x="806.0" y="784.0" font-size="14" fill="#243746" text-anchor="start" font-weight="bold">Prawn, DP2</text>
+<text x="806.0" y="809.0" font-size="14" fill="#344C61" text-anchor="start">This field lies among the stars of</text>
+<text x="806.0" y="829.0" font-size="14" fill="#344C61" text-anchor="start">the scorpion’s tail.</text>
+<text x="92.5" y="882.0" font-size="12" fill="#56697D" text-anchor="start">Circles mark positions only. The six red circles without a name are the Rubin SV fields. Lines between stars are a guide to the eye.</text>
+</svg>

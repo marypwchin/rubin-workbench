@@ -1,0 +1,4 @@
+# Settings for the check of external links (.github/workflows/links.yml).
+# A link that answers 403 (refused) or 429 (too many requests) counts as reachable:
+# some sites give these answers to automated requests for pages that open in a browser.
+accept = ["100..=103", "200..=299", "403", "429"]
