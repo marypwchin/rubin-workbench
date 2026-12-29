@@ -1,4 +1,7 @@
 url,repository,path,commit,committed,read
+https://dp1.lsst.io/,lsst/dp1_lsst_io,docs/index.rst,c63c674c1560ee30979c93ff29a43c594a6f4fd5,2026-08-10,2026-12-29
+https://dp1.lsst.io/overview/observations.html,lsst/dp1_lsst_io,docs/overview/observations.rst,4067a42d7c5d238af8e790c0d62cdfcdaae36f57,2026-02-04,2026-12-29
+https://dp1.lsst.io/products/catalogs/object.html,lsst/dp1_lsst_io,docs/products/catalogs/object.rst,822105c9a8a00a3c960ae33a2d7b08cd3029073b,2025-09-22,2026-12-29
 https://dp2.lsst.io/,lsst/dp2_lsst_io,docs/index.rst,d9589dd06e78dcd71c695a63ed1020bc6c62fd83,2026-12-15,2026-12-28
 https://dp2.lsst.io/access/index.html,lsst/dp2_lsst_io,docs/access/index.rst,d9589dd06e78dcd71c695a63ed1020bc6c62fd83,2026-12-15,2026-12-28
 https://dp2.lsst.io/overview/known_issues.html,lsst/dp2_lsst_io,docs/overview/known_issues.rst,50bca563dac188ddbed7928d2b99e74b069f0373,2026-12-17,2026-12-28
@@ -6,6 +9,7 @@ https://dp2.lsst.io/overview/observations.html,lsst/dp2_lsst_io,docs/overview/ob
 https://dp2.lsst.io/products/catalogs/dia_object.html,lsst/dp2_lsst_io,docs/products/catalogs/dia_object.rst,c3bf084d97f4c077cb871c4edc5c8fe42a9146af,2026-10-23,2026-12-28
 https://dp2.lsst.io/products/catalogs/dia_source.html,lsst/dp2_lsst_io,docs/products/catalogs/dia_source.rst,f24b5c31ccf4c8ade41775e40c3bf24296de17d8,2026-09-28,2026-12-28
 https://dp2.lsst.io/products/catalogs/forced_source.html,lsst/dp2_lsst_io,docs/products/catalogs/forced_source.rst,458cf3d2888a8ab6039d44154809abd4d7082c70,2026-07-24,2026-12-28
+https://dp2.lsst.io/products/catalogs/index.html,lsst/dp2_lsst_io,docs/products/catalogs/index.rst,642cb2b5ec7e3523e1caa0d6c90142c87d6dcb4d,2026-12-14,2026-12-29
 https://dp2.lsst.io/products/catalogs/object.html,lsst/dp2_lsst_io,docs/products/catalogs/object.rst,c3bf084d97f4c077cb871c4edc5c8fe42a9146af,2026-10-23,2026-12-28
 https://dp2.lsst.io/products/catalogs/source.html,lsst/dp2_lsst_io,docs/products/catalogs/source.rst,46b3362771dbba3a8334d426311cf70946b044bc,2026-07-14,2026-12-28
 https://dp2.lsst.io/products/catalogs/visit.html,lsst/dp2_lsst_io,docs/products/catalogs/visit.rst,c7718615924a04801530bd468e52fde62811aa3c,2026-07-14,2026-12-28
@@ -16,4 +20,6 @@ https://dp2.lsst.io/products/images/difference_image.html,lsst/dp2_lsst_io,docs/
 https://dp2.lsst.io/products/images/visit_image.html,lsst/dp2_lsst_io,docs/products/images/visit_image.rst,f4a5ccbf936169dd9b579ec269a9e6dfad74a2b4,2026-12-11,2026-12-28
 https://dp2.lsst.io/products/maps/skymap.html,lsst/dp2_lsst_io,docs/products/maps/skymap.rst,0a354d6877ad238b2a71541d3a6c86700cef4a07,2026-08-09,2026-12-28
 https://dp2.lsst.io/tutorials/notebook/209/notebook-209-1.html,lsst/dp2_lsst_io,docs/tutorials/notebook/209/209_1_Object_table_flags.html,43ab81e7f2dd78d74aa9dbcfd7135fa6eef8a919,2026-11-03,2026-12-28
+https://sdm-schemas.lsst.io/,lsst/sdm_schemas,browser/index.md,98b959ddecfdbaf7df1a9b2da92bbc918016a787,2024-07-31,2026-12-29
+https://sdm-schemas.lsst.io/dp1.html,lsst/sdm_schemas,python/lsst/sdm/schemas/dp1.yaml,ae3a93b42354e3fd1888c8ed4bdcce1db06b677e,2026-10-16,2026-12-29
 https://sdm-schemas.lsst.io/dp2.html,lsst/sdm_schemas,python/lsst/sdm/schemas/dp2.yaml,8655cf45b4fc93a603a85af8afac4d6353a99446,2026-08-13,2026-12-28

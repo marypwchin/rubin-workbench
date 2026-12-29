@@ -7,9 +7,9 @@ file on the day the page was read, the date of that commit, and the day of the
 reading.
 This script asks GitHub for the latest commit to each file and fails when it
 differs from the recorded one: the page is then read again, and the statements
-that rest on it are checked. The script also lists the pages of the DP1 and DP2
-documentation and of the schema browser that the repository cites and that have
-no row in the file.
+that rest on it are checked. The script also fails when the repository cites a
+page of the DP1 or DP2 documentation or of the schema browser that has no row
+in the file, and lists such pages.
 
 After a page has been read again,
     python scripts/check_rubin_docs.py --read URL [URL ...]
@@ -109,7 +109,7 @@ def main():
         print(f'Cited without a recorded reading: {url}')
     print(f'Checked {len(rows)} pages; {changed} changed; '
           f'{len(without_row)} cited without a recorded reading.')
-    return changed
+    return changed + len(without_row)
 
 
 if __name__ == '__main__':

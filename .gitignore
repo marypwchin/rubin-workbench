@@ -1,5 +1,22 @@
 # Rubin data that only data rights holders may access (Rubin data policy, DPOL-703)
 *.parquet
+*.parq
+*.pq
+*.fits
+*.fits.*
+*.fz
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.votable
+*.vot
+*.ecsv
+*.tsv
 case_files.csv
 private/
 
